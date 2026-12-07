@@ -15,7 +15,7 @@
     "@workspace/ui-core": "workspace:*",
     "@workspace/ui-template-management": "workspace:*",
     "axios": "^1.7.9",
-    "next": "16.0.7",
+    "next": "16.5.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1"
   },
